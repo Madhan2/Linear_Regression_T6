@@ -9,3 +9,7 @@
 This custom model was implemented by coding in Google Colab.
 
 <img src = "https://github.com/Madhan2/Linear_Regression_T6/blob/main/Screenshot%202026-12-21%20101633.png" width = 700px >
+
+![](https://github.com/Madhan2/Linear_Regression_T6/blob/main/download.png)
+
+                       Custom Model
